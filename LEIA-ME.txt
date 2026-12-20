@@ -1,5 +1,11 @@
-CAFÉ DA ELI — SITE NO ESTILO DO PRIMEIRO JPG
-1. Baixe e extraia este arquivo ZIP.
+CAFÉ DA ELI — SITE COM FORMULÁRIO DE CONTATO
+
+1. Extraia o arquivo ZIP.
 2. Mantenha a pasta imagens junto do arquivo index.html.
 3. Abra index.html no navegador para visualizar o site.
-O site usa as fotografias enviadas e inclui botão para abrir o endereço no Google Maps.
+4. O formulário envia nome, WhatsApp, aniversário, e-mail, produto favorito e comentários para atendimento.cafedaeli@gmail.com por meio do serviço FormSubmit.
+
+IMPORTANTE — ATIVAÇÃO DO FORMULÁRIO:
+Na primeira utilização, o FormSubmit enviará uma mensagem de confirmação para atendimento.cafedaeli@gmail.com. Abra esse e-mail e clique no link de ativação. Depois dessa confirmação, os próximos envios do formulário serão encaminhados normalmente para esse endereço.
+
+O envio do formulário requer conexão com a internet. O restante do site continua podendo ser visualizado localmente.

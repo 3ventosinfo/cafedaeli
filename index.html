@@ -65,6 +65,25 @@ nav a:hover{color:var(--gold)}
 .instagram-button .instagram-icon{font-size:1.2rem;line-height:1}
 @media(max-width:620px){.instagram-button{margin-top:6px}}
 
+
+.contact-section{background:linear-gradient(135deg,#f8f3e9,#eee2ce);padding:46px 20px 54px;border-top:1px solid #d7bd8b}
+.contact-card{max-width:850px;margin:auto;background:#fffdf8;border:1px solid #e2c990;border-radius:22px;padding:30px;box-shadow:0 12px 32px #4b2a1018}
+.contact-heading{text-align:center;margin-bottom:25px}
+.contact-heading h2{margin:0 0 8px;color:#17110a;font-size:clamp(1.9rem,3vw,2.5rem);font-weight:normal;font-style:italic}
+.contact-heading p{font:1rem/1.6 Arial,sans-serif;color:#756b5c;margin:0}
+.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.form-field{display:flex;flex-direction:column;gap:7px}
+.form-field.full{grid-column:1/-1}
+.form-field label{font:700 .9rem Arial,sans-serif;color:#342719}
+.form-field input,.form-field select,.form-field textarea{width:100%;border:1px solid #d8c8aa;border-radius:10px;padding:13px 14px;background:#fff;color:#211b12;font:1rem Arial,sans-serif;outline:none}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:#b98732;box-shadow:0 0 0 3px #d9aa4f30}
+.form-field textarea{min-height:115px;resize:vertical}
+.form-submit{grid-column:1/-1;display:flex;justify-content:center;margin-top:4px}
+.form-submit button{border:0;border-radius:999px;padding:15px 30px;background:linear-gradient(135deg,#b98732,#e6c27d);color:#17110a;font:700 1rem Arial,sans-serif;cursor:pointer;box-shadow:0 5px 15px #4a2c1428}
+.form-submit button:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.form-note{text-align:center;color:#817565;font: .8rem/1.5 Arial,sans-serif;margin:15px 0 0}
+@media(max-width:620px){.contact-card{padding:22px 17px}.contact-form{grid-template-columns:1fr}.form-field.full,.form-submit{grid-column:auto}}
+
 </style>
 </head>
 <body>
@@ -102,6 +121,54 @@ nav a:hover{color:var(--gold)}
     <div class="visit">Venha nos visitar!<small>Vai ser uma alegria receber você.</small></div>
   </div>
 </section>
+
+<section class="contact-section" id="contato">
+  <div class="contact-card">
+    <div class="contact-heading">
+      <h2>Vamos manter contato? ♡</h2>
+      <p>Conte um pouquinho sobre você e suas delícias favoritas. Será um prazer falar com você!</p>
+    </div>
+    <form class="contact-form" action="https://formsubmit.co/atendimento.cafedaeli@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Novo contato pelo site — Café da Eli">
+      <input type="hidden" name="_template" value="table">
+      <div class="form-field">
+        <label for="nome">Nome *</label>
+        <input id="nome" name="Nome" type="text" autocomplete="name" placeholder="Seu nome" required>
+      </div>
+      <div class="form-field">
+        <label for="zap">WhatsApp / ZAP *</label>
+        <input id="zap" name="WhatsApp" type="tel" autocomplete="tel" placeholder="(DDD) 00000-0000" required>
+      </div>
+      <div class="form-field">
+        <label for="aniversario">Data de aniversário</label>
+        <input id="aniversario" name="Data de aniversário" type="date">
+      </div>
+      <div class="form-field">
+        <label for="email">E-mail *</label>
+        <input id="email" name="E-mail" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+      </div>
+      <div class="form-field full">
+        <label for="produto">Qual produto você mais gosta?</label>
+        <select id="produto" name="Produto favorito">
+          <option value="">Selecione sua preferência</option>
+          <option>Cafés especiais</option>
+          <option>Bolos e doces</option>
+          <option>Brownies</option>
+          <option>Lanches</option>
+          <option>Um pouquinho de tudo!</option>
+          <option>Outro</option>
+        </select>
+      </div>
+      <div class="form-field full">
+        <label for="comentarios">Comentários</label>
+        <textarea id="comentarios" name="Comentários" placeholder="Deixe sua mensagem, sugestão ou conte o que gostaria de encontrar por aqui..."></textarea>
+      </div>
+      <div class="form-submit"><button type="submit">Enviar mensagem ♡</button></div>
+    </form>
+    <p class="form-note">* Campos obrigatórios. Seus dados serão enviados à equipe do Café da Eli para retorno do contato.</p>
+  </div>
+</section>
+
 </main>
 <footer class="footer"><div class="footer-inner">
   <div class="features"><span><b>♧</b> Bolos artesanais</span><span><b>♡</b> Lanches deliciosos</span><span><b>☕</b> Cafés especiais</span></div>
