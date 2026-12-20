@@ -1,11 +1,36 @@
-CAFÉ DA ELI — SITE COM FORMULÁRIO DE CONTATO
+CAFÉ DA ELI — FORMULÁRIO COM ENVIO POR E-MAIL/SMTP
 
-1. Extraia o arquivo ZIP.
-2. Mantenha a pasta imagens junto do arquivo index.html.
-3. Abra index.html no navegador para visualizar o site.
-4. O formulário envia nome, WhatsApp, aniversário, e-mail, produto favorito e comentários para atendimento.cafedaeli@gmail.com por meio do serviço FormSubmit.
+O visual do site foi mantido. O formulário agora usa EmailJS para enviar os dados ao e-mail:
+atendimento.cafedaeli@gmail.com
 
-IMPORTANTE — ATIVAÇÃO DO FORMULÁRIO:
-Na primeira utilização, o FormSubmit enviará uma mensagem de confirmação para atendimento.cafedaeli@gmail.com. Abra esse e-mail e clique no link de ativação. Depois dessa confirmação, os próximos envios do formulário serão encaminhados normalmente para esse endereço.
+IMPORTANTE: o site está preparado, mas o envio real só funcionará depois de configurar a conta EmailJS. Não é seguro colocar usuário e senha SMTP diretamente no HTML público.
 
-O envio do formulário requer conexão com a internet. O restante do site continua podendo ser visualizado localmente.
+CONFIGURAÇÃO:
+1. Crie uma conta gratuita em https://www.emailjs.com/
+2. No painel EmailJS, adicione/conecte um serviço de e-mail. Selecione um provedor disponível ou configure o serviço SMTP, conforme as opções oferecidas na sua conta.
+3. Crie um template de e-mail com os seguintes campos/variáveis:
+   - Para (To email): atendimento.cafedaeli@gmail.com
+   - Assunto: Novo contato pelo site — Café da Eli
+   - {{nome}}
+   - {{whatsapp}}
+   - {{aniversario}}
+   - {{email}}
+   - {{produto_favorito}}
+   - {{comentarios}}
+   No campo destinatário (To Email) do template, use {{to_email}}; no assunto, use {{subject}}.
+4. Copie Service ID, Template ID e Public Key no painel.
+5. Abra index.html em um editor de texto e procure:
+   COLOQUE_SUA_PUBLIC_KEY
+   COLOQUE_SEU_SERVICE_ID
+   COLOQUE_SEU_TEMPLATE_ID
+   Substitua cada texto pelo respectivo valor da sua conta, mantendo as aspas.
+6. Salve e publique novamente o site.
+
+COMPORTAMENTO:
+- O formulário mostra o estado de envio.
+- Os campos são limpos somente quando o EmailJS confirma o envio.
+- Se ocorrer erro, os dados permanecem preenchidos para que o visitante tente novamente.
+- O envio depende de internet e da configuração correta do EmailJS/template/serviço.
+
+SEGURANÇA:
+Nunca coloque senha SMTP, senha de e-mail ou chave privada no código do site. O EmailJS utiliza uma Public Key própria para o envio no navegador. Configure limites e proteção contra spam no painel EmailJS.
