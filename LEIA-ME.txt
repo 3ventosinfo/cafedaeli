@@ -1,0 +1,14 @@
+Café da Eli — site atualizado
+
+Conteúdo:
+- index.html: site com vídeo na abertura, no lugar da foto.
+- cafe-da-eli-video-completo.mp4: vídeo original.
+- LEIA-ME.txt: estas instruções.
+
+Para publicar:
+1. Descompacte o ZIP.
+2. Envie index.html e cafe-da-eli-video-completo.mp4 para a mesma pasta da hospedagem (geralmente public_html ou www).
+3. Abra o site e confira. Se necessário, atualize com Ctrl+F5.
+
+O vídeo inicia sem som, em repetição, quando permitido pelo navegador.
+Os controles permitem ativar o som e pausar. O restante do site foi preservado.
