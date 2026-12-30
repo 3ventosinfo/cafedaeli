@@ -1,0 +1,22 @@
+Café da Eli — site atualizado
+==============================
+
+Como publicar
+-------------
+Suba o arquivo index.html para a hospedagem do cafedaeli.site, substituindo o atual.
+O index.html já leva todas as imagens embutidas (logotipo, plaquinha e QR Code),
+então não é preciso subir mais nada. A pasta assets é só cópia de reserva.
+
+O que mudou nesta versão
+-----------------------
+- Logotipo real do Instagram @eli_cafe013, recortado do perfil: pequenininho
+  no cabeçalho, no topo da página, e também nos detalhes (rodapé).
+- Fontes cerca de 20% maiores que o tamanho original, mantendo a proporção.
+- Frase principal no topo: "A cada café, uma nova ideia."
+- Plaquinha vintage estilo anos 50 em preto e dourado
+  ("Amor ao café — feito com amor") no lugar da foto.
+- Horário: segunda a sábado das 8h às 19h; domingo fechado.
+- QR Code em seção própria na parte de baixo do site.
+- Sem vídeo.
+- Endereço: R. Dr. Assis Corrêa, 55, Gonzaga, Santos/SP.
+- Instagram: @eli_cafe013
